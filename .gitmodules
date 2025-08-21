@@ -1,0 +1,8 @@
+[submodule "auth-service"]
+	path = auth-service
+	url = https://github.com/Gomez98/auth-service
+	branch = master
+[submodule "etnia"]
+	path = etnia
+	url = https://github.com/Gomez98/etnia
+	branch = master

@@ -6,3 +6,19 @@
 	path = etnia
 	url = https://github.com/Gomez98/etnia
 	branch = master
+[submodule "grupo-etnia-service"]
+	path = grupo-etnia-service
+	url = https://github.com/Gomez98/grupo-etnia-service
+	branch = master
+[submodule "sexo-service"]
+	path = sexo-service
+	url = https://github.com/Gunz9v/sexo-service
+	branch = master
+[submodule "pais-service"]
+	path = pais-service
+	url = https://github.com/Gunz9v/pais-service
+	branch = master
+[submodule "diagnostico-service"]
+	path = diagnostico-service
+	url = https://github.com/Gunz9v/diagnostico-service
+	branch = master

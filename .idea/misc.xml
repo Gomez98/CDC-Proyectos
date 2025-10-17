@@ -4,16 +4,21 @@
   <component name="MavenProjectsManager">
     <option name="originalFiles">
       <list>
-        <option value="$PROJECT_DIR$/etnia/pom.xml" />
+        <option value="$PROJECT_DIR$/api-gateway/pom.xml" />
         <option value="$PROJECT_DIR$/auth-service/pom.xml" />
-        <option value="$PROJECT_DIR$/grupo-etnia-service/pom.xml" />
-        <option value="$PROJECT_DIR$/sexo-service/pom.xml" />
+        <option value="$PROJECT_DIR$/eureka-server/pom.xml" />
         <option value="$PROJECT_DIR$/pais-service/pom.xml" />
-        <option value="$PROJECT_DIR$/diagnostico-service/pom.xml" />
+        <option value="$PROJECT_DIR$/log-service/pom.xml" />
+        <option value="$PROJECT_DIR$/log-service/sync-service/pom.xml" />
+        <option value="$PROJECT_DIR$/sync-service/pom.xml" />
+        <option value="$PROJECT_DIR$/masters-service/pom.xml" />
       </list>
     </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/log-service/sync-service/pom.xml" />
+      </set>
+    </option>
   </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_21" default="true" project-jdk-name="corretto-21" project-jdk-type="JavaSDK">
-    <output url="file://$PROJECT_DIR$/out" />
-  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_24" project-jdk-name="corretto-21" project-jdk-type="JavaSDK" />
 </project>

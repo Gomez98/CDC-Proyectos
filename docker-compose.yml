@@ -1,124 +1,134 @@
-version: "3.9"
-
 services:
-  auth-service:
+  eureka-server:
+    networks: [interop-net]
     build:
-      context: ./auth-service
-      dockerfile: Dockerfile
-    container_name: auth-service
+      context: ./eureka-server
+    container_name: eureka-server
+    ports:
+      - "8761:8761"
+    environment:
+      - TZ=America/Lima
+      - JAVA_TOOL_OPTIONS=-Duser.timezone=America/Lima
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8761 || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 20
+
+  api-gateway:
+    networks: [interop-net]
+    build:
+      context: ./api-gateway
+    container_name: api-gateway
     ports:
       - "8080:8080"
+    depends_on:
+      eureka-server:
+        condition: service_healthy
     environment:
-      SPRING_PROFILES_ACTIVE: docker
-      JAVA_OPTS: -Xms256m -Xmx512m
-    healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://localhost:8080/actuator/health | grep '\"status\":\"UP\"' || exit 1"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
-    networks:
-      - app-net
-  diagnostico-service:
+      - TZ=America/Lima
+      - JAVA_TOOL_OPTIONS=-Duser.timezone=America/Lima
+
+  auth-service:
+    networks: [interop-net]
     build:
-      context: ./diagnostico-service
-      dockerfile: Dockerfile
+      context: ./auth-service
+    container_name: auth-service
+    depends_on:
+      eureka-server:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: "docker"  
+      TZ: America/Lima
+      JAVA_TOOL_OPTIONS: -Duser.timezone=America/Lima
     ports:
       - "8081:8081"
-    environment:
-      SPRING_PROFILES_ACTIVE: docker
-      JAVA_OPTS: -Xms256m -Xmx512m
-      # Si NO lo definiste en application-docker.yml, descomenta la siguiente línea:
-      # CLIENTS_ETNIA_BASE_URL: http://etnia-service:8080
-    depends_on:
-      etnia-service:
-        condition: service_healthy
-    healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://localhost:8081/actuator/health | grep '\"status\":\"UP\"' || exit 1"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
 
-  etnia-service:
+  sync-service:
+    networks: [interop-net]
     build:
-      context: ./etnia
-      dockerfile: Dockerfile
-    container_name: etnia-service
-    ports:
-      - "8082:8082"
+      context: ./sync-service
+    container_name: sync-service
+    depends_on:
+      eureka-server:
+        condition: service_healthy
     environment:
-      SPRING_PROFILES_ACTIVE: docker
-      JAVA_OPTS: -Xms256m -Xmx512m
-    healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://localhost:8082/actuator/health | grep '\"status\":\"UP\"' || exit 1"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
-      start_period: 40s
-    networks:
-      - app-net
-  grupo-etnia-service:
-    build:
-      context: ./grupo-etnia-service
-      dockerfile: Dockerfile
+      SPRING_PROFILES_ACTIVE: "docker"
+      DB_HOST: mariadb-cdc
+      DB_PORT: "3306"
+      DB_NAME: interoperabilidad
+      DB_USER: root
+      DB_PASSWORD: InterCdc2025#
+      JWT_SECRET: "b5d5e5f4e1a6b7d3ed8a51c2c85c7b9d417e5e86b3d0307b8196c8a12c7b2659"
+      TZ: America/Lima
+      JAVA_TOOL_OPTIONS: -Duser.timezone=America/Lima
     ports:
       - "8083:8083"
-    environment:
-      SPRING_PROFILES_ACTIVE: docker
-      JAVA_OPTS: -Xms256m -Xmx512m
-      # Si NO lo definiste en application-docker.yml, descomenta la siguiente línea:
-      # CLIENTS_ETNIA_BASE_URL: http://etnia-service:8080
-    depends_on:
-      etnia-service:
-        condition: service_healthy
     healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://localhost:8083/actuator/health | grep '\"status\":\"UP\"' || exit 1"]
-      interval: 30s
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8083/actuator/health || exit 1"]
+      interval: 10s
       timeout: 5s
-      retries: 3
-      start_period: 40s
+      retries: 20
+      start_period: 30s
 
-  pais-service:
+  log-service:
+    networks: [interop-net]
     build:
-      context: ./pais-service
-      dockerfile: Dockerfile
+      context: ./log-service
+    container_name: log-service
+    depends_on:
+      eureka-server:
+        condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: "docker"
+      DB_HOST: mariadb-cdc
+      DB_PORT: "3306"
+      DB_NAME: interoperabilidad
+      DB_USER: root
+      DB_PASSWORD: InterCdc2025#
+      JWT_SECRET: "b5d5e5f4e1a6b7d3ed8a51c2c85c7b9d417e5e86b3d0307b8196c8a12c7b2659"
+      TZ: America/Lima
+      JAVA_TOOL_OPTIONS: -Duser.timezone=America/Lima
     ports:
       - "8084:8084"
-    environment:
-      SPRING_PROFILES_ACTIVE: docker
-      JAVA_OPTS: -Xms256m -Xmx512m
-      # Si NO lo definiste en application-docker.yml, descomenta la siguiente línea:
-      # CLIENTS_ETNIA_BASE_URL: http://etnia-service:8080
-    depends_on:
-      etnia-service:
-        condition: service_healthy
     healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://localhost:8084/actuator/health | grep '\"status\":\"UP\"' || exit 1"]
-      interval: 30s
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8084/actuator/health || exit 1"]
+      interval: 10s
       timeout: 5s
-      retries: 3
-      start_period: 40s
-  sexo-service:
+      retries: 20
+      start_period: 30s
+
+  masters-service:
+    networks: [interop-net]
     build:
-      context: ./sexo-service
-      dockerfile: Dockerfile
-    ports:
-      - "8085:8085"
-    environment:
-      SPRING_PROFILES_ACTIVE: docker
-      JAVA_OPTS: -Xms256m -Xmx512m
-      # Si NO lo definiste en application-docker.yml, descomenta la siguiente línea:
-      # CLIENTS_ETNIA_BASE_URL: http://etnia-service:8080
+      context: ./masters-service
+    container_name: masters-service
     depends_on:
-      etnia-service:
+      eureka-server:
         condition: service_healthy
+    environment:
+      SPRING_PROFILES_ACTIVE: "docker"
+      DB_HOST: mariadb-cdc
+      DB_PORT: "3306"
+      DB_NAME: interoperabilidad
+      DB_USER: root
+      DB_PASSWORD: InterCdc2025#
+      JWT_SECRET: "b5d5e5f4e1a6b7d3ed8a51c2c85c7b9d417e5e86b3d0307b8196c8a12c7b2659"
+      TZ: America/Lima
+      JAVA_TOOL_OPTIONS: -Duser.timezone=America/Lima
+    ports:
+      - "8082:8082"
     healthcheck:
-      test: ["CMD-SHELL", "curl -fsS http://localhost:8085/actuator/health | grep '\"status\":\"UP\"' || exit 1"]
-      interval: 30s
+      test: ["CMD-SHELL", "wget -qO- http://localhost:8082/actuator/health || exit 1"]
+      interval: 10s
       timeout: 5s
-      retries: 3
-      start_period: 40s
+      retries: 20
+      start_period: 30s
+
+
 networks:
-  app-net:
-    driver: bridge
+  interop-net:
+    external: true
+
+volumes:
+  mariadb_data: {}

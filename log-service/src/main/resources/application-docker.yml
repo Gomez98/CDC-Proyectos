@@ -1,0 +1,50 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: log-service
+  datasource:
+    url: jdbc:mariadb://${DB_HOST:localhost}:${DB_PORT:3307}/${DB_NAME:interoperabilidad}?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf8mb4
+    username: ${DB_USER:log_user}
+    password: ${DB_PASSWORD:Log123!}
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate     # o none/update según tu flujo
+    properties:
+      hibernate.globally_quoted_identifiers: true
+    show-sql: false
+  jpa.hibernate.naming:
+    physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyLegacyJpaImpl
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka
+  instance:
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${HOSTNAME}:${server.port}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+# (opcional) levels de log recomendados
+logging:
+  level:
+    org.springframework.web: INFO
+    org.hibernate.SQL: ERROR
+    org.hibernate.orm.jdbc.bind: ERROR
+
+jwt:
+  secret: ${JWT_SECRET:b5d5e5f4e1a6b7d3ed8a51c2c85c7b9d417e5e86b3d0307b8196c8a12c7b2659}
+  issuer: API Cliente CDC
+  audience: cdc-frontend

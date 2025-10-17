@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ae106d1b-fd28-4c4d-80b3-165d924c802e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/01-init.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/02-schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/java/gob/cdc/gateway/GatewayApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/java/gob/cdc/gateway/GatewaySecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application-docker.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/client/ExternalAuthClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/config/JwtAuthFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/config/JwtVerifier.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/web/dto/Data.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/web/dto/ExternalAuthRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/web/dto/ExternalAuthResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/src/main/java/gob/cdc/eureka/EurekaServerApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/src/main/resources/application-docker.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eureka-server/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/LogServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/config/JwtAuthFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/config/JwtVerifier.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/domain/entity/ApiErrorLog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/domain/entity/ApiRequestLog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/repository/ApiErrorLogRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/repository/ApiRequestLogRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/service/ErrorLogService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/service/RequestLogService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/service/spec/ErrorLogSpecifications.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/service/spec/RequestLogSpecifications.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/ErrorLogController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/RequestLogController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/dto/CreateErrorLogRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/dto/CreateRequestLogRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/dto/ErrorLogRowDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/dto/PageResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/dto/RequestLogRowDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/error/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/mapper/ErrorLogMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/java/gob/cdc/logservice/web/mapper/RequestLogMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/resources/application-docker.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/log-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/BaseEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/ApiUsuario.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/Condicion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/Empresa.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/EmpresaDiag.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/EnfMetodoCondicion.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/Enfermedad.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/EnfermedadExamen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/EnfermedadMetodo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/Examen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/TipoDocumento.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/domain/entity/TipoMetodoExamen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/ApiUsuarioRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/CondicionRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/EmpresaDiagRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/EmpresaRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/EnfMetodoCondicionRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/EnfermedadExamenRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/EnfermedadMetodoRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/EnfermedadRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/ExamenRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/TipoDocumentoRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/repository/TipoMetodoExamenRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/ApiUsuarioService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/CondicionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/EmpresaDiagService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/EmpresaService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/EnfMetodoCondicionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/EnfermedadExamenService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/EnfermedadMetodoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/EnfermedadService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/ExamenService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/TipoDocumentoService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/TipoMetodoExamenService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/service/util/Now.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/ApiUsuarioController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/CondicionController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/EmpresaController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/EmpresaDiagController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/EnfMetodoCondicionController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/EnfermedadController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/EnfermedadExamenController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/EnfermedadMetodoController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/ExamenController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/TipoDocumentoController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/TipoMetodoExamenController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/ApiUsuarioCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/ApiUsuarioDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/ApiUsuarioUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/CondicionCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/CondicionDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/CondicionUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EmpresaCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EmpresaDiagCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EmpresaDiagDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EmpresaDiagUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EmpresaDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EmpresaUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfExamenCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfExamenDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfExamenUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfMetodoCondCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfMetodoCondDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfMetodoCondUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfermedadCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfermedadDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfermedadMetodoCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfermedadMetodoDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfermedadMetodoUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/EnfermedadUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/ExamenCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/ExamenDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/ExamenUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/PageResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/TipoDocumentoCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/TipoDocumentoDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/TipoDocumentoUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/TipoMetodoCreateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/TipoMetodoDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/dto/TipoMetodoUpdateReq.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/java/gob/cdc/mastersservice/web/mapper/TipoDocumentoMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/masters-service/src/main/resources/application-docker.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/domain/entity/MaestroCambio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/repository/MaestroCambioRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/service/MaestroCambioService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/web/MaestroCambioController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/web/dto/MaestroCambioCompareResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/web/dto/MaestroCambioDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/web/dto/PageResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/java/gob/cdc/syncservice/web/mapper/MaestroCambioMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/sync-service/src/main/resources/application-docker.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/CDC Proyectos.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/config/DataSeeder.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/domain/UserAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/repository/UserAccountRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/service/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/service/ApiUsuarioAuthService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/service/TokenStore.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/web/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/web/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/java/gob/cdc/auth_service/web/dto/MeResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/resources/application-docker.yml" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/src/main/resources/application-docker.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/src/main/resources/application.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/auth-service/src/test/java/gob/cdc/auth_service/AuthServiceApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/auth-service/src/test/java/gob/cdc/auth_service/ApiUsuarioAuthServiceApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/diagnostico-service" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/etnia" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/.gitattributes" beforeDir="false" afterPath="$PROJECT_DIR$/log-service/.gitattributes" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/GrupoEtniaServiceApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/config/DataSeeder.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/domain/EthnicityGroup.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/exception/ApiError.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/exception/ApiFieldError.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/exception/DuplicateResourceException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/exception/EthnicityGroupNotFoundException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/exception/GlobalExceptionHandler.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/repository/EthnicityGroupRepository.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/service/EthnicityGroupService.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/service/impl/EthnicityGroupServiceImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/web/EthnicityGroupController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/web/dto/EthnicGroupRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/java/gob/cdc/maestro/grupo_etnia_service/web/dto/EthnicityGroupResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/resources/application-docker.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/main/resources/application.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/grupo-etnia-service/src/test/java/gob/cdc/maestro/grupo_etnia_service/GrupoEtniaServiceApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/eureka-server/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/eureka-server/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/eureka-server/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/src/main/java/gob/cdc/maestro/localidad_service/LocalidadServiceApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/localidad-service/src/test/java/gob/cdc/maestro/localidad_service/LocalidadServiceApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pais-service" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sexo-service" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/log-service/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/log-service/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/log-service/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/src/main/java/gob/cdc/maestro/ubigeo_service/UbigeoServiceApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ubigeo-service/src/test/java/gob/cdc/maestro/ubigeo_service/UbigeoServiceApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/log-service/src/test/java/gob/cdc/logservice/LogServiceApplicationTests.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Exception" />
+        <option value="Record" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Gomez98&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Gomez98/auth-service.git&quot;,
+    &quot;accountId&quot;: &quot;4789b5ba-5fdf-4567-866e-a33a4f8737e5&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="31an2d7xisRYeffKP4Cvtq3UBYv" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Notification.DisplayName-DoNotAsk-DatabaseConfigFileWatcher.found": "New/updated database configurations found",
+    "Notification.DoNotAsk-DatabaseConfigFileWatcher.found": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.EtniaApplication.executor": "Run",
+    "Spring Boot.EurekaServerApplication.executor": "Run",
+    "Spring Boot.GatewayApplication.executor": "Run",
+    "Spring Boot.GrupoEtniaServiceApplication.executor": "Run",
+    "Spring Boot.PaisServiceApplication.executor": "Run",
+    "Spring Boot.UbigeoServiceApplication.executor": "Run",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/GERMAN/Documents/CDC Proyectos/masters-service",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\GERMAN\Documents\CDC Proyectos\masters-service" />
+      <recent name="C:\Users\GERMAN\Documents\CDC Proyectos\masters-service\src\main\resources" />
+      <recent name="C:\Users\GERMAN\Documents\CDC Proyectos\log-service\src\main\java\gob\cdc\logservice\config" />
+      <recent name="C:\Users\GERMAN\Documents\CDC Proyectos\log-service" />
+      <recent name="C:\Users\GERMAN\Documents\CDC Proyectos\sync-service" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="gob.cdc.syncservice.web.dto" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="KtorApplicationConfigurationType" />
+        <option value="MicronautRunConfigurationType" />
+        <option value="QuarkusRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="EurekaServerApplication" value="FAILED" />
+              <entry key="GatewayApplication" value="FAILED" />
+              <entry key="PaisServiceApplication" value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.EurekaServerApplication">
+    <configuration name="AuthServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="auth-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="gob.cdc.auth_service.AuthServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EurekaServerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="eureka-server" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="gob.cdc.eureka.EurekaServerApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="api-gateway" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="gob.cdc.gateway.GatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LogServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="log-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="gob.cdc.logservice.LogServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MastersServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="masters-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="gob.cdc.mastersservice.MastersServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PaisServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="pais-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="gob.cdc.maestros.pais.PaisServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SyncServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="sync-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="gob.cdc.syncservice.SyncServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="Spring Boot.LogServiceApplication" />
+      <item itemvalue="Spring Boot.MastersServiceApplication" />
+      <item itemvalue="Spring Boot.SyncServiceApplication" />
+      <item itemvalue="Spring Boot.AuthServiceApplication" />
+      <item itemvalue="Spring Boot.EurekaServerApplication" />
+      <item itemvalue="Spring Boot.GatewayApplication" />
+      <item itemvalue="Spring Boot.PaisServiceApplication" />
+    </list>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.23892.409" />
+        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-IU-252.23892.409" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ae106d1b-fd28-4c4d-80b3-165d924c802e" name="Changes" comment="" />
+      <created>1755770844490</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1755770844490</updated>
+      <workItem from="1755770845693" duration="50481000" />
+      <workItem from="1756480717980" duration="789000" />
+      <workItem from="1756481529260" duration="748000" />
+      <workItem from="1756482292791" duration="3088000" />
+      <workItem from="1757078660178" duration="656000" />
+      <workItem from="1757683663758" duration="22184000" />
+      <workItem from="1758882030364" duration="71600000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
